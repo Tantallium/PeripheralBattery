@@ -16,7 +16,7 @@
 - MCHOSE：源码注释记录参考官方 M HUB 网页脚本及其 SHA256，具体名称和历史摘要保留在 PROTOCOLS.md。当前公开快照不含该脚本。
 - Xbox：通过 Windows BLE API 访问标准 GATT Battery Service；参考 [Bluetooth SIG Battery Service](https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/BAS_v1.1/out/en/index-en.html)和 PROTOCOLS.md 所列 Microsoft 文档。
 
-原源码包含“独立编写、未复制 GPL 项目文件”的开发声明。此次核查确认当前文件清单未携带这些项目的源文件，但未逐段追溯全部开发历史或完成代码相似性、著作权归属及许可兼容性审计，因此保留其为开发声明，不把它视为已完成版权审计。协议参考资料的公开可访问性不等于其代码可以按 MIT 重新授权。
+原源码包含“独立编写、未复制 GPL 项目文件”的开发声明。此次核查确认当前文件清单未携带这些项目的源文件，但未逐段追溯全部开发历史或完成代码相似性、著作权归属及许可兼容性审计，因此保留其为开发声明，不把它视为已完成版权审计。协议参考资料及其中的代码适用各自的许可条款。
 
 ## 图标
 

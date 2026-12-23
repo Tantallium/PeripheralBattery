@@ -51,4 +51,4 @@ Settings and error logs are stored under `%LOCALAPPDATA%\PeripheralBattery`. The
 
 ## License and sources
 
-This project uses the [MIT License](LICENSE), copyright `2026 Tantallium`. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for dependencies, protocol references, and the limits of the source review. Upstream code, documentation, and trademarks remain subject to their respective terms.
+Project material owned by the copyright holder or cleared for relicensing is licensed under the [MIT + No Claude License (MITNC-1.0)](LICENSE), copyright `2026 Tantallium`. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for dependencies, protocol references, and the limits of the source review. Upstream code, documentation, and trademarks remain subject to their respective terms.

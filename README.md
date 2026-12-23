@@ -51,4 +51,4 @@ dotnet run --project tests/PeripheralBattery.CoordinatorChecks -c Release
 
 ## 许可证与来源
 
-本项目采用 [MIT License](LICENSE)，署名 `2026 Tantallium`。依赖、协议参考与来源核查边界见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。上游代码、文档和商标仍受各自条款约束。
+本仓库中由项目方持有版权或获准重新授权的内容采用 [MITNC-1.0（MIT + No Claude）](LICENSE)，版权署名为 `2026 Tantallium`。依赖、协议参考与来源核查边界见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。上游代码、文档和商标仍受各自条款约束。
